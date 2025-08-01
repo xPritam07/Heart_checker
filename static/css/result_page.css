@@ -1,0 +1,24 @@
+.custom-red {
+    background-color: #ff6b63 !important;
+    font-weight: 600;
+}
+
+main{
+    margin-top: 30px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.image-container {
+    height: 300px;
+}
+
+img{
+    height: 300px;
+}

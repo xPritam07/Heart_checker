@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+
+{% block stylesheet %}
+    <link rel="stylesheet" href="/static/css/result_page.css">
+{% endblock %}
+
+{% block title %}
+    Prediction
+{% endblock %}
+
+{% block content %}
+    <header>
+        <!-- Image and text -->
+       <nav class="navbar navbar-dark custom-red justify-content-center">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <span class="h1 mb-0">Heart Disease Predictor</span>
+            </a>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+            <div class="image-container">
+                <img src="/static/images/undraw_heartbroken_ocfa.svg" alt="">
+            </div>
+            <div class="heading">
+                <h1>
+                    Your chance of getting a heart disease is
+                </h1>
+            </div>
+            <div class="value">
+                <h1>{{ prediction.prediction }}</h1>
+            </div>
+            <a href="{{ url_for('go_back') }}">
+                <button class="btn btn-primary">Go Back</button>
+            </a>
+        </div>
+    </main>
+{% endblock %}
